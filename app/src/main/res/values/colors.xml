@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de colores principal (Azul y Rojo) -->
+    <color name="colorPrimary">#1976D2</color> <!-- Azul principal -->
+    <color name="colorPrimaryDark">#0D47A1</color> <!-- Azul oscuro para la barra de estado -->
+    <color name="colorAccent">#D32F2F</color> <!-- Rojo para acentos y elementos interactivos -->
+
+    <!-- Colores base para la app -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores para tema oscuro -->
+    <color name="dark_background">#121212</color> <!-- Fondo principal oscuro -->
+    <color name="dark_card_background">#1E1E1E</color> <!-- Fondo para tarjetas, un poco más claro -->
+    <color name="text_primary_on_dark">#FFFFFF</color> <!-- Color de texto principal (blanco) -->
+    <color name="text_secondary_on_dark">#BDBDBD</color> <!-- Color de texto secundario (gris claro) -->
+
+    <!-- Colores de texto (manteniendo compatibilidad) -->
+    <color name="white_text">#FFFFFF</color>
+    <color name="grey_text">#BDBDBD</color>
+
+    <!-- Antigua paleta (verde) -->
+    <color name="field_green_dark">#004D40</color>
+    <color name="field_green_light">#00796B</color>
+</resources>

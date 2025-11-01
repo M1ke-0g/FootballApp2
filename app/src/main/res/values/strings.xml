@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre principal de la aplicación -->
+    <string name="app_name">FootballApp</string>
+
+    <!-- Strings proporcionadas por ti: -->
+    <string name="team_crest">Escudo del equipo de fútbol</string>
+    <string name="team_name">Nombre del Equipo</string>
+
+    <!-- String necesario para la accesibilidad en item_team.xml (Bandera del equipo) -->
+    <string name="team_flag_description">Bandera del equipo</string>
+
+    <!-- Puedes agregar más strings aquí según las necesidades de tu app -->
+</resources>
